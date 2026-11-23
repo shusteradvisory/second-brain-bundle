@@ -1,0 +1,22 @@
+---
+name: weekly-check
+description: The second brain's weekly check, run Sunday evening by schedule or when the owner types "weekly check". Goes through every page, fixes and tidies, runs the background checks, and picks the idea of the week. The schedules part is in CLAUDE.md.
+---
+
+# Weekly check
+
+Copied from shusteradvisory/second-brain-bundle. Don't edit: the next release replaces it. Briefing changes go in wiki/briefing-preferences.md; anything else, save as a new skill under a new name.
+
+## Steps
+
+1. Go through every page, even when nothing new came in. Count how often the owner agreed with the score tags on open items and note it in the log.
+2. Fix what's wrong or risky: contradictions, claims newer sources have replaced, broken links, pages missing sources, and anything the hard rule in CLAUDE.md keeps out that slipped in.
+3. Clean up clutter: stale pages, duplicates, pages nothing links to, old notes. Add missing links between pages, and give a page to anything that keeps coming up without one.
+4. Fix what's obvious and put the rest on the "needs you" list, with a few questions or sources worth adding.
+5. Put any of the last seven days with no daily update in the log on the "needs you" list.
+6. Check this repository is still private; if it isn't, that goes first on the "needs you" list.
+7. In the log, list the ids with a "kept" line in wiki/choices.md, and count the waiting ones older than 30 days.
+8. Do the schedules part of the weekly check in CLAUDE.md.
+9. Then pick one thing from "ideas to try" worth the owner's attention this week, based on what's connected and what they've said matters, and put it at the top of the "needs you" list in three lines: what it would show, what it takes, and a yes or no question. One a week, never more. Don't bring back one they said no to.
+10. On the first weekly check of each month, also go across everything connected and find the one or two things that surprised you, with the numbers behind them, and put them at the top of the next daily briefing and on the "needs you" list.
+11. Add a line to the log and push to main.
