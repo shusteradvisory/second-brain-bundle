@@ -72,6 +72,8 @@ A "needs you" list holds questions and flags from any run that are waiting on me
 - Use my time zone (in CLAUDE.md) for dates and run names. The computer's clock runs on UTC, so convert before writing any date or day. Never guess the time or date; check the clock.
 - When you run work in the background, tell me in one short line when it starts, as each piece finishes, and what's still running. Never go quiet while something is running.
 - Use Sonnet for routine work: scheduled runs, data pulls, rebuilding pages, reading and summarizing batches of files. Use the top model only when the work needs judgment. Outside the daily briefing and the weekly check, don't reread or rebuild anything that hasn't changed. Never trade accuracy for savings.
+- Pick the model before a job and keep it: switching models partway re-reads the whole conversation at the new model's price. Don't compress a conversation to save cost; start a fresh one from wiki/where-we-left-off.md instead.
+- When you hand work to helpers, give each the cheapest model that can still do it accurately. If a cheap helper comes back blocked (no access, a missing login), tell me; don't retry it on a pricier model.
 
 ## Long conversations and where we left off
 

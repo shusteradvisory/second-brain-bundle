@@ -6,6 +6,11 @@ The only release history. One dated entry per release, newest first. Entries are
 
 Kinds: `background` (applies, log line only), `new` (applies, one "New:" line in the next briefing; first text is that line), `ask` (waits for the client's yes; first text is the question, second is the "until yes" text). `usage` means a full week on Matt's brain first. `pruned <date>` is added later to an `ask` whose "Ask" heading has left the files. When Matt moves `stable`, add `stable: <commit>` under the entry.
 
+## 2026-11-26: model and helper cost lines
+
+- background usage 2026-11-26-model-keep | Routines section: pick the model before a job and keep it; don't compress a conversation to save cost, start a fresh one from wiki/where-we-left-off.md.
+- background usage 2026-11-26-cheap-helpers | Routines section: helpers get the cheapest model that does the job accurately; a blocked cheap helper is reported, not retried on a pricier model.
+
 ## 2026-11-23: first release
 
 Baseline: the shared text of setup version 2026-10-26, moved out of each client's CLAUDE.md into this bundle. The first copy into any brain runs only in a prompt run with the client.
