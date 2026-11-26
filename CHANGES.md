@@ -6,6 +6,13 @@ The only release history. One dated entry per release, newest first. Entries are
 
 Kinds: `background` (applies, log line only), `new` (applies, one "New:" line in the next briefing; first text is that line), `ask` (waits for the client's yes; first text is the question, second is the "until yes" text). `usage` means a full week on Matt's brain first. `pruned <date>` is added later to an `ask` whose "Ask" heading has left the files. When Matt moves `stable`, add `stable: <commit>` under the entry.
 
+## 2026-11-26: keep the always-read rules small
+
+12,000 words and 20 rules are starting targets, not tested limits; revisit after the first 8a log lines.
+
+- ask 2026-11-26-own-rules-pages | When you give me a standing rule, can I save it on the page it's about (a person, a business, a routine) and tell you where, so only rules for everything are read every time? Yes or no. | When I give you a standing rule of my own, add it under "What I set up myself" in CLAUDE.md (asking first, as CLAUDE.md says).
+- background usage 2026-11-26-weekly-size | Weekly check step 8a: word count of what every conversation reads, hooks and routines, from the repository only; one yes or no "needs you" item the first time (or when grown) it passes 12,000 words, more than 20 own rules, an extra hook, or a duplicated or unlisted schedule.
+
 ## 2026-11-26: model and helper cost lines
 
 - background usage 2026-11-26-model-keep | Routines section: pick the model before a job and keep it; don't compress a conversation to save cost, start a fresh one from wiki/where-we-left-off.md.

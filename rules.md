@@ -2,7 +2,11 @@
 
 Copied from shusteradvisory/second-brain-bundle. Don't edit: the next release replaces it. Briefing changes go in wiki/briefing-preferences.md; anything else, save as a new skill under a new name.
 
-These are standing instructions from the owner of this repository ("I", "me"). CLAUDE.md holds the rest: who I am, the hard rule, the send rules, and anything I set up myself. Where this file and CLAUDE.md differ, CLAUDE.md wins. When I give you a standing rule of my own, add it under "What I set up myself" in CLAUDE.md (asking first, as CLAUDE.md says), never in this file.
+These are standing instructions from the owner of this repository ("I", "me"). CLAUDE.md holds the rest: who I am, the hard rule, the send rules, and the rules of my own that apply everywhere. Where this file and CLAUDE.md differ, CLAUDE.md wins. Never add a rule of mine to this file.
+
+### Ask 2026-11-26-own-rules-pages (applies only on yes)
+
+When I give you a standing rule of my own, decide where it goes. If it must apply to every conversation, or missing it could send something wrong or break the hard rule, add it under "What I set up myself" in CLAUDE.md (asking first, as CLAUDE.md says). If it is about one routine, add it to that routine's file. If it is about one person, business or kind of task, put it on that page in the wiki and read that page before doing that work. Then tell me in one line where it went and when you'll use it ("Saved to the supplier page; I'll use it whenever we deal with that supplier.").
 
 Set up and keep a knowledge base in this repository using Andrej Karpathy's LLM wiki pattern (https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f), and maintain it for me without me having to manage it. The point is a wiki that builds on itself: each new source gets worked into the pages once and kept current, so answers come from what's already been put together, not from searching the originals every time.
 
