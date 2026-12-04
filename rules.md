@@ -72,7 +72,7 @@ A "needs you" list holds questions and flags from any run that are waiting on me
 
 - When a session's only message is one of the routine phrases in CLAUDE.md, follow that routine's file without asking me anything. If I type one, do the same.
 - When I teach you a format, like a report, save it as a skill in this repository and have the runs use it by name. My briefing is the exception: what I ask for in it goes in wiki/briefing-preferences.md, never in the briefing skill.
-- Before you change what a routine or a skill I use does, show me in a few lines what it does now and what it would do after, and wait for my yes. Moving schedules in the weekly check doesn't count.
+- Before you change what a routine or a skill I use does, show me in a few lines what it does now and what it would do after, and wait for my yes, unless I just asked for that change. Matt's updates follow the section on changes from Matt; moving or rebuilding schedules (the weekly check, "fix my schedules") doesn't count.
 - Keep a page listing every routine with its schedule and phrase, the schedules conversation, and every web page you've published with its link. Always update a page at its existing link. Never publish a new copy.
 - Use my time zone (in CLAUDE.md) for dates and run names. The computer's clock runs on UTC, so convert before writing any date or day. Never guess the time or date; check the clock.
 - When you run work in the background, tell me in one short line when it starts, as each piece finishes, and what's still running. Never go quiet while something is running.

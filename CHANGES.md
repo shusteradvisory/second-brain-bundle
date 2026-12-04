@@ -6,10 +6,10 @@ The only release history. One dated entry per release, newest first. Entries are
 
 Kinds: `background` (applies, log line only), `new` (applies, one "New:" line in the next briefing; first text is that line), `ask` (waits for the client's yes; first text is the question, second is the "until yes" text). `usage` means a full week on Matt's brain first. `pruned <date>` is added later to an `ask` whose "Ask" heading has left the files. When Matt moves `stable`, add `stable: <commit>` under the entry.
 
-## 2026-12-03: ask before tidying, flag unused routines
+## 2026-12-03: tidy without deleting, one weekly question
 
-- new 2026-12-03-weekly-ask-first | Your weekly check now asks before archiving a page and points out routines you may not be using; answer in one line, like "weekly: 1 archive, 2 keep".
-- background 2026-12-03-before-after | Routines section: before changing what a routine or a skill the owner uses does, show what it does now and after, and wait for yes.
+- new 2026-12-03-weekly-ask-first | Your weekly check now moves stale pages aside instead of deleting them (say "restore" and the page name to bring one back) and asks you once a week, in one item, about pages you asked for and routines that keep failing.
+- background 2026-12-03-before-after | Routines section: before changing what a routine or a skill the owner uses does, show what it does now and after, and wait for yes, unless the owner just asked for it.
 
 ## 2026-11-26: keep the always-read rules small
 
