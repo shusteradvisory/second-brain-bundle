@@ -4,7 +4,13 @@ The only release history. One dated entry per release, newest first. Entries are
 
     - <kind> [usage] <id> [pruned <date>] | <text> | <text>
 
+An entry can end with two more texts, always last and in this order: `applies if: <condition>`, for a change that only fits some setups, and `drive: <instruction>`, the whole instruction for brains kept in Google Drive or a Claude Project, which read this file directly. The copier ignores both. A Drive or Project brain acts only on entries with a `drive:` text and lists the rest as repo only.
+
 Kinds: `background` (applies, log line only), `new` (applies, one "New:" line in the next briefing; first text is that line), `ask` (waits for the client's yes; first text is the question, second is the "until yes" text). `usage` means a full week on Matt's brain first. `pruned <date>` is added later to an `ask` whose "Ask" heading has left the files. When Matt moves `stable`, add `stable: <commit>` under the entry.
+
+## 2026-12-07: sources readout
+
+- new usage 2026-12-07-sources-readout | Once a month your weekly check now tells you if anything stopped coming into your morning update, and asks before connecting anything. | applies if: the brain has a weekly check or a morning job | drive: Once a month, on the first morning job of the month, rewrite a page called "Sources readout" (dated): 1) each connector or folder this job reads, and how many items it saved from each in the last seven days, marking any with none "quiet or broken?"; 2) anything connected that this job doesn't read; 3) anything that failed or asked to reconnect; 4) up to two tools the owner's own email or notes show they use every week that aren't connected, with the evidence in a few words, never for accounting, payroll or payment systems. If 3 or 4 has something new, add one line to the briefing saying what it is and what a yes does, like "Call notes stopped coming in Tuesday. Say 'fix 1' in a chat and I'll walk you through it." Never connect, disconnect or change what this job reads on your own; a yes in chat is when you help.
 
 ## 2026-12-03: tidy without deleting, one weekly question
 

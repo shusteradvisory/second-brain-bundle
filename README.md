@@ -39,7 +39,7 @@ Anything else in `rules.md` and the skills applies on its own (`background`, or 
 ## Release checklist
 
 1. Make the change in `rules.md` or a skill. A change that asks first goes under its own `### Ask <id> (applies only on yes)` heading; the old text is never kept here.
-2. Add the `CHANGES.md` entry: dated, every change on its own line with its kind and an id; each `ask` with its question (yes or no, plain words, no context needed) and its "until yes" text; `usage` on anything that changes how much the client's runs use.
+2. Add the `CHANGES.md` entry: dated, every change on its own line with its kind and an id, ending with `applies if:` when it only fits some setups and `drive:` (the full instruction) when Drive and Project brains should get it, both after the until-yes text; each `ask` with its question (yes or no, plain words, no context needed) and its "until yes" text; `usage` on anything that changes how much the client's runs use.
 3. Push to `main`. Read Matt's next morning run: the log line, the briefing, any ask. For a copier change, also confirm the run's commit is "Bundle <commit>", not "Bundle failed".
 4. After a few clean days (a week for `usage`), read the whole `copier/copy.js` diff since the last `stable` (it runs as code in every client session), then move `stable` to that commit and add `stable: <commit>` under the entry.
 5. To prune an ask: remove its heading in a release and add `pruned <date>` to its entry. Never delete an entry.
